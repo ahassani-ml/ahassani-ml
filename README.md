@@ -47,7 +47,7 @@ Passionate about problem-solving and innovation, with a solid foundation in **Ar
 ---
 
 ### 🚀 Selected Projects
-- **[MlOps-CyberIntelligence](https://github.com/DOWNLOAD-it/MlOps-CyberIntelligence):** network intrusion detection platform with streaming, automated training and a live dashboard.
+- **[mlops-cyber-intelligence](https://github.com/DOWNLOAD-it/mlops-cyber-intelligence):** network intrusion detection platform with streaming, automated training and a live dashboard.
 - **[morocco-car-price-prediction](https://github.com/DOWNLOAD-it/morocco-car-price-prediction):** used car prices in Morocco, from web scraping to a Django app.
 - **[ai-financial-advisor](https://github.com/DOWNLOAD-it/ai-financial-advisor):** savings predictions and an AI chat for a monthly budget.
 - **[asl-recognition-app](https://github.com/DOWNLOAD-it/asl-recognition-app):** sign language letters recognised from a webcam.
