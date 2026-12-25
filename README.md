@@ -6,39 +6,39 @@ I work on data science and AI, and I like taking a project all the way: collecti
 
 ## Projects
 
-### [Network intrusion detection platform](https://github.com/DOWNLOAD-it/mlops-cyber-intelligence)
+### [Network intrusion detection platform](https://github.com/ahassani-ml/mlops-cyber-intelligence)
 
 Streams network traffic, trains and compares models automatically, and shows alerts on a live security dashboard. Built with a team; I wrote most of this version.
 
 `Python` `Redpanda` `Dagster` `dbt` `MLflow` `FastAPI` `Next.js` `Docker`
 
-### [Car price prediction in Morocco](https://github.com/DOWNLOAD-it/morocco-car-price-prediction)
+### [Car price prediction in Morocco](https://github.com/ahassani-ml/morocco-car-price-prediction)
 
 I scraped 74,000 car ads, cleaned them, compared five models and put the best one in a web app. It explains 90% of the price variation on cars it had not seen (R² 0.895), with an average error of about 13,600 MAD.
 
 `Python` `LightGBM` `scikit-learn` `Django` `BeautifulSoup`
 
-### [Sign language recognition](https://github.com/DOWNLOAD-it/asl-recognition-app)
+### [Sign language recognition](https://github.com/ahassani-ml/asl-recognition-app)
 
 Reads American Sign Language letters from a webcam, using both the hand image and the position of 21 points on the hand.
 
 `TensorFlow` `MediaPipe` `OpenCV` `Flask`
 
-<img src="https://raw.githubusercontent.com/DOWNLOAD-it/asl-recognition-app/master/1.png" width="560" alt="The app showing a hand signing the letter Y, recognised with 96.6% confidence">
+<img src="https://raw.githubusercontent.com/ahassani-ml/asl-recognition-app/master/1.png" width="560" alt="The app showing a hand signing the letter Y, recognised with 96.6% confidence">
 
-### [AI financial advisor](https://github.com/DOWNLOAD-it/ai-financial-advisor)
+### [AI financial advisor](https://github.com/ahassani-ml/ai-financial-advisor)
 
 Estimates how much you could save in eight spending categories, then explains the result in a chat powered by a language model.
 
 `Django` `Next.js` `PyCaret` `Groq`
 
-### [Automated cloud deployment](https://github.com/DOWNLOAD-it/portfolio)
+### [Automated cloud deployment](https://github.com/ahassani-ml/portfolio)
 
 A React site that Jenkins builds and deploys to Kubernetes, on AWS servers created with Terraform and set up with Ansible.
 
 `Terraform` `Ansible` `Jenkins` `Kubernetes` `Docker`
 
-### [Spam detection, CPU vs GPU](https://github.com/DOWNLOAD-it/spam-detection-svm-gpu)
+### [Spam detection, CPU vs GPU](https://github.com/ahassani-ml/spam-detection-svm-gpu)
 
 The same classifier trained both ways: up to 6.5 times faster on the GPU, with identical scores.
 
