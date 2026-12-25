@@ -37,12 +37,21 @@ Passionate about problem-solving and innovation, with a solid foundation in **Ar
 #### **⚙️ MLOps, DevOps & Infrastructure**
 <p align="left">
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/CI/CD-FFB13B?style=for-the-badge&logo=githubactions&logoColor=white" />
+  <img src="https://img.shields.io/badge/CI%2FCD-FFB13B?style=for-the-badge&logo=githubactions&logoColor=white" />
   <img src="https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black" />
   <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
 </p>
+
+---
+
+### 🚀 Selected Projects
+- **[MlOps-CyberIntelligence](https://github.com/DOWNLOAD-it/MlOps-CyberIntelligence):** network intrusion detection platform with streaming, automated training and a live dashboard.
+- **[morocco-car-price-prediction](https://github.com/DOWNLOAD-it/morocco-car-price-prediction):** used car prices in Morocco, from web scraping to a Django app.
+- **[ai-financial-advisor](https://github.com/DOWNLOAD-it/ai-financial-advisor):** savings predictions and an AI chat for a monthly budget.
+- **[asl-recognition-app](https://github.com/DOWNLOAD-it/asl-recognition-app):** sign language letters recognised from a webcam.
+- **[portfolio](https://github.com/DOWNLOAD-it/portfolio)** and **[aws-jenkins-k3s-infrastructure](https://github.com/DOWNLOAD-it/aws-jenkins-k3s-infrastructure):** a React site deployed by Jenkins to Kubernetes on AWS.
 
 ---
 
@@ -71,7 +80,7 @@ Passionate about problem-solving and innovation, with a solid foundation in **Ar
 ### 📫 Let's Connect
 <p align="left">
 <a href="https://www.linkedin.com/in/abderrahmane-hassani-ab0a69298/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:abderrahmane.hassani123@gmail.com><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="mailto:abderrahmane.hassani123@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 ---
