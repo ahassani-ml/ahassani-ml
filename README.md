@@ -1,89 +1,56 @@
-# 👋 Hello, I'm HASSANI Abderrahmane!
+# Hi, I'm Abderrahmane Hassani
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=36BCF7&width=500&lines=Data+Scientist+%26+AI+Engineer;Fullstack+%26+Web3+Developer;DevOps+%2F+MLOps+Explorer;German+Learner+(B2)" alt="Typing SVG" />
-</p>
+I work on data science and AI, and I like taking a project all the way: collecting the data, training the model, and putting it in an app people can use. I also build full-stack web apps and the pipelines that deploy them.
 
----
+[LinkedIn](https://www.linkedin.com/in/abderrahmane-hassani-ab0a69298/) · [Email](mailto:abderrahmane.hassani123@gmail.com)
 
-### 🖋️ Professional Profile
-Passionate about problem-solving and innovation, with a solid foundation in **Artificial Intelligence** concepts and **Machine Learning** techniques. I possess a strong background in programming languages such as **Python** and **Java**, coupled with practical experience in data analysis and model development. I am committed to leveraging these skills to drive impactful solutions in cutting-edge AI projects.
+## Projects
 
----
+### [Network intrusion detection platform](https://github.com/DOWNLOAD-it/mlops-cyber-intelligence)
 
-### 🛠️ Professional Skill Set
+Streams network traffic, trains and compares models automatically, and shows alerts on a live security dashboard. Built with a team; I wrote most of this version.
 
-#### **🤖 AI, Machine Learning & Data Science**
-<p align="left">
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Matplotlib-ffffff?style=for-the-badge&logo=matplotlib&logoColor=black" />
-  <img src="https://img.shields.io/badge/Seaborn-444444?style=for-the-badge&logo=python&logoColor=white" />
-</p>
+`Python` `Redpanda` `Dagster` `dbt` `MLflow` `FastAPI` `Next.js` `Docker`
 
-#### **🌐 Web Development & Web3**
-<p align="left">
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
-  <img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Scala-DC322F?style=for-the-badge&logo=scala&logoColor=white" />
-</p>
+### [Car price prediction in Morocco](https://github.com/DOWNLOAD-it/morocco-car-price-prediction)
 
-#### **⚙️ MLOps, DevOps & Infrastructure**
-<p align="left">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/CI%2FCD-FFB13B?style=for-the-badge&logo=githubactions&logoColor=white" />
-  <img src="https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black" />
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
-</p>
+I scraped 74,000 car ads, cleaned them, compared five models and put the best one in a web app. It explains 90% of the price variation on cars it had not seen (R² 0.895), with an average error of about 13,600 MAD.
 
----
+`Python` `LightGBM` `scikit-learn` `Django` `BeautifulSoup`
 
-### 🚀 Selected Projects
-- **[mlops-cyber-intelligence](https://github.com/DOWNLOAD-it/mlops-cyber-intelligence):** network intrusion detection platform with streaming, automated training and a live dashboard.
-- **[morocco-car-price-prediction](https://github.com/DOWNLOAD-it/morocco-car-price-prediction):** used car prices in Morocco, from web scraping to a Django app.
-- **[ai-financial-advisor](https://github.com/DOWNLOAD-it/ai-financial-advisor):** savings predictions and an AI chat for a monthly budget.
-- **[asl-recognition-app](https://github.com/DOWNLOAD-it/asl-recognition-app):** sign language letters recognised from a webcam.
-- **[portfolio](https://github.com/DOWNLOAD-it/portfolio)** and **[aws-jenkins-k3s-infrastructure](https://github.com/DOWNLOAD-it/aws-jenkins-k3s-infrastructure):** a React site deployed by Jenkins to Kubernetes on AWS.
+### [Sign language recognition](https://github.com/DOWNLOAD-it/asl-recognition-app)
 
----
+Reads American Sign Language letters from a webcam, using both the hand image and the position of 21 points on the hand.
 
-### 📈 GitHub Stats & Activity
-<p align="left">
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=DOWNLOAD-it&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DOWNLOAD-it&layout=compact&theme=tokyonight" />
-</p>
+`TensorFlow` `MediaPipe` `OpenCV` `Flask`
 
----
+<img src="https://raw.githubusercontent.com/DOWNLOAD-it/asl-recognition-app/master/1.png" width="560" alt="The app showing a hand signing the letter Y, recognised with 96.6% confidence">
 
-### 🎯 Methodology & Focus
-- **Frameworks:** Expert in **Agile** Scrum and classic SDLC methods.
-- **Languages:** Fluent in **Python and JavaScript**.
-- **IDE:** Primary environment is **Visual Studio Code**.
-- **Current Goal:** Mastering **German B2** and bridging Deep Learning with Web3.
+### [AI financial advisor](https://github.com/DOWNLOAD-it/ai-financial-advisor)
 
----
+Estimates how much you could save in eight spending categories, then explains the result in a chat powered by a language model.
 
-### 🎵 Lifestyle
-* **Audio:** Usually streaming via **Samsung Music**.
-* **Environment:** Powered by **Linux**.
+`Django` `Next.js` `PyCaret` `Groq`
 
----
+### [Automated cloud deployment](https://github.com/DOWNLOAD-it/portfolio)
 
-### 📫 Let's Connect
-<p align="left">
-<a href="https://www.linkedin.com/in/abderrahmane-hassani-ab0a69298/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:abderrahmane.hassani123@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
+A React site that Jenkins builds and deploys to Kubernetes, on AWS servers created with Terraform and set up with Ansible.
 
----
-<p align="center">
-  <i>"Building the future with code and data."</i>
-</p>
+`Terraform` `Ansible` `Jenkins` `Kubernetes` `Docker`
+
+### [Spam detection, CPU vs GPU](https://github.com/DOWNLOAD-it/spam-detection-svm-gpu)
+
+The same classifier trained both ways: up to 6.5 times faster on the GPU, with identical scores.
+
+`scikit-learn` `RAPIDS cuML`
+
+## Tools
+
+| | |
+|---|---|
+| **Data and AI** | Python, TensorFlow, PyTorch, scikit-learn, pandas, NumPy, Matplotlib, Seaborn |
+| **Web** | JavaScript, React, Next.js, Django, Flask, FastAPI |
+| **Deployment** | Docker, Kubernetes, Jenkins, GitHub Actions, Terraform, Ansible, Linux |
+| **Also worked with** | Java, Scala, Hadoop, Oracle, Solidity |
+
+I'm also learning German (B2).
